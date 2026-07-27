@@ -1,0 +1,13 @@
+# Core solution dependencies (local development)
+numpy>=1.22
+pandas>=2.0
+scikit-learn>=1.4
+scipy>=1.7
+xgboost>=3.0
+matplotlib>=3.7
+
+# Required only to run the real Kaggle evaluation gateway locally
+# (data/kaggle_evaluation/*). The custom backtest in src/hull_tactical/backtest.py
+# does NOT need these.
+polars>=1.0
+grpcio>=1.60
